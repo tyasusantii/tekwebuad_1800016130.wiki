@@ -42,7 +42,20 @@ e. Tunggu installasi selesai dan dapat info bahwa NodeJs sudah terinstall.
 f. setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya setelah di enter dengan tulisan npm -v maka akan muncul versi dari NodeJs itu sendiri.
 
 4. Cantumkan Hasil Installasi Berupa Screenshoot Versi NodeJs dan npm yang Berhasil Dipasang:
+
 ![image](https://user-images.githubusercontent.com/62322069/76934630-0f04d180-6922-11ea-9171-1053ea313864.png)
+
+![image](https://user-images.githubusercontent.com/62322069/76937734-f26b9800-6927-11ea-8220-7c850ca4d4fd.png)
+
+![image](https://user-images.githubusercontent.com/62322069/76937762-fc8d9680-6927-11ea-99d7-6ad83414262b.png)
+
+![image](https://user-images.githubusercontent.com/62322069/76937795-0b744900-6928-11ea-968e-89f948e1f345.png)
+
+![image](https://user-images.githubusercontent.com/62322069/76937825-19c26500-6928-11ea-89eb-1750cc05b978.png)
+
+![image](https://user-images.githubusercontent.com/62322069/76937846-22b33680-6928-11ea-843b-a9643dc53ab5.png)
+
+![image](https://user-images.githubusercontent.com/62322069/76937872-2e9ef880-6928-11ea-9554-ee5d1ec609b8.png)
 
 
 
