@@ -44,16 +44,5 @@ f. setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya se
 4. Cantumkan Hasil Installasi Berupa Screenshoot Versi NodeJs dan npm yang Berhasil Dipasang:
 ![image](https://user-images.githubusercontent.com/62322069/76934630-0f04d180-6922-11ea-9171-1053ea313864.png)
 
-![image](https://user-images.githubusercontent.com/62322069/76934654-1b892a00-6922-11ea-8130-4cee5611a89d.png)
-
-![image](https://user-images.githubusercontent.com/62322069/76934689-2e036380-6922-11ea-82d4-527271e274cc.png)
-
-![image](https://user-images.githubusercontent.com/62322069/76934734-44a9ba80-6922-11ea-9138-2c8c4914cfe0.png)
-
-![image](https://user-images.githubusercontent.com/62322069/76934766-53906d00-6922-11ea-870e-6aaad60a2393.png)
-
-![image](https://user-images.githubusercontent.com/62322069/76934789-6014c580-6922-11ea-8bcf-97c06cda8702.png)
-
-![image](https://user-images.githubusercontent.com/62322069/76934807-6e62e180-6922-11ea-839a-0cb68e23e9a7.png)
 
 
