@@ -7,7 +7,6 @@ NodeJs dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu 
 
 Untuk mengeksekusi Javascript sebagai bahasa server diperlukan engine yang cepat dan mempunyai performansi yang bagus. Engine Javascript dari Google bernama V8-lah yang dipakai oleh NodeJs yang juga merupakan engine yang dipakai oleh browser Google Chrome.
 
-NodeJs, alih-alih mengalokasikan thread untuk setiap poin, dia hanya akan membuat thread hanya apabila ada event yang membutuhkan hal tersebut. Contohnya untuk kasus di atas, ketika program mengambil data dari database, program hanya akan membuat thread atau dengan kata lain mulai memproses poin ketiga hanya apabila data dari database sudah diterima, menggunakan callback. Selain itu, bila ada proses lain yang tidak tergantung pada data tadi, maka proses tersebut akan dijalankan tanpa harus menunggu pengambilan data selesai.
 
 Kelebihan Memakai NodeJs :
 a. NodeJs menggunakan bahasa pemrograman JavaScript yang diklaim sebagai bahasa pemrograman yang paling populer dan banyak dikenal oleh masyarakat luas
@@ -42,10 +41,4 @@ f. setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya se
 
 4. Cantumkan Hasil Installasi Berupa Screenshoot Versi NodeJs dan npm yang Berhasil Dipasang?
 
-1
 
-Screenshot (266)
-
-Screenshot (267)
-
-Screenshot (269)
